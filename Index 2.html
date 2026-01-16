@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta
+      name="viewport"
+      content="width=device-width, initial scale=1.0"
+      charset="UFT-8"
+      lang="en"
+    />
+    <link rel="stylesheet" href="./style2.css" />
+    <title>Table Design</title>
+
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+      }
+
+      td {
+        border: 2px solid #010f6b;
+        padding: 5px;
+        text-align: justify;
+      }
+
+      tr:nth-child(even) {
+        background-color: blue;
+        color: aqua;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- TABLE -->
+    <table>
+      <thead>
+        <tr>
+          <td>COMPANY</td>
+          <td>FIRST NAME</td>
+          <td>LAST NAME</td>
+          <td>EMAIL</td>
+          <td>COUNTRY</td>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Energxi</td>
+          <td>Ola</td>
+          <td>Osb</td>
+          <td>osb@gmail.com</td>
+          <td>Nigeria</td>
+        </tr>
+
+        <tr>
+          <td>Energxi</td>
+          <td>Ola</td>
+          <td>Osb</td>
+          <td>osb@gmail.com</td>
+          <td>Nigeria</td>
+        </tr>
+
+        <tr>
+          <td>Energxi</td>
+          <td>Ola</td>
+          <td>Osb</td>
+          <td>osb@gmail.com</td>
+          <td>Nigeria</td>
+        </tr>
+
+        <tr>
+          <td>Energxi</td>
+          <td>Ola</td>
+          <td>Osb</td>
+          <td>osb@gmail.com</td>
+          <td>Nigeria</td>
+        </tr>
+
+        <tr>
+          <td>Omap</td>
+          <td>Adewale</td>
+          <td>Kemi</td>
+          <td>adewalekemi@gmail.com</td>
+          <td>Ghana</td>
+        </tr>
+      </tbody>
+
+      <!-- TABLE FOOTER -->
+
+      <tfoot>
+        <tr>
+          <td>TOTAL</td>
+          <td></td>
+          <td>Sum</td>
+          <td>6</td>
+          <td></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <br />
+
+    <!-- FORM -->
+    <input type="email" />
+    <input type="number" />
+    <input type="password" name="" id="" />
+    <input type="image" src="" alt="" />
+    <input type="range" name="" id="" />
+    <input type="color" name="" id="" />
+    <input type="checkbox" name="" id="" />
+    <input type="search" name="" id="" />
+    <input type="datetime-local" name="" id="">
+
+    <!-- LOGIN PAGE -->
+
+    <section>
+      <form>
+        <div>
+          <label for="email">Email</label>
+          <br />
+          <input type="email" name="" id="" />
+        </div> 
+        <br>
+        <div>
+          <label for="password">password</label>
+          <br />
+          <input type="password" name="" id="" />
+        </div>
+        <div>
+          <button>Login</button>
+        </div>
+        <div>
+          <label for="Rememeber">Rememeber me</label>
+          <input type="checkbox" name="" id="" />
+        </div>
+      </form>
+    </section>
+
+    <br />
+
+    <textarea rows="5" cols="20" id=""></textarea>
+
+    <!-- SELECT INPUT -->
+     <br />
+
+    <label for="Countries"></label>
+    <select name="Countries" id="">
+      <option value="">Nigeria</option>
+      <option value="">USA</option>
+      <option value="">Canada</option>
+      <option value="">UK</option>
+    </select>
+
+    <select>
+        <optgroup label="Africa">
+        <option value="">Kenya</option>
+        <option value="">Morrocco</option>
+        <option value="">Nigeria</option>
+        <option value="">Zambia</option>
+        </optgroup>
+
+         <optgroup label="Asia">
+        <option value="">China</option>
+        <option value="">Iran</option>
+        <option value="">Iraq</option>
+        <option value="">Phillipine</option>
+        </optgroup>
+
+    </select>
+    <br/>
+
+    <!-- FORM VALIDATION  -->
+     <input type="tel" minlength="11" maxlength="11">
+     <br>
+     <br>
+<input type="tel" required minlength="11" maxlength="11">
+<br>
+<br>
+<input value="Adedeji" readonly>
+<br>
+<br>
+
+
+<!-- FORM  -->
+<form action="">
+ <input placeholder="Enter your phone number here" minlength="11" maxlength="11">
+     <br>
+     <br>
+<input type="number" required min="10" max="10">
+
+<br>
+<input autocomplete="tel" placeholder="Enter your phone number here" minlength="11" maxlength="11">
+
+<br>
+<br>
+</br>
+<input pattern="[A-Za-z1-9]{3}" type="text" required>
+<input type="submit">
+
+</form>
+
+
+
+
+  </body>
+</html>
